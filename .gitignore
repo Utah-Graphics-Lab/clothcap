@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pth
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+*.npz
+*.hdf5
+*.npy
+output/
+cpp/build/
+imgui.ini
+.polyscope.ini
